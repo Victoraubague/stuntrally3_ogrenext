@@ -39,6 +39,86 @@
                 "texture": "dakar_barrel_norm.png",
                 "sampler": "Sampler_10"
             }
+        },
+        "DH": {
+            "macroblock": "Macroblock_0",
+            "blendblock": "Blendblock_0",
+            "shadow_const_bias": 0.01,
+            "workflow": "metallic",
+            "diffuse": {
+                "value": [
+                    1,
+                    1,
+                    1
+                ],
+                "background": [
+                    1,
+                    1,
+                    1,
+                    1
+                ],
+                "texture": "DH_diff.jpg",
+                "sampler": "Sampler_10"
+            },
+            "metalness": {
+                "value": 1.0,
+                "texture": "DH_metal.png",
+                "sampler": "Sampler_10"
+            },
+            "roughness": {
+                "value": 1.0,
+                "texture": "DH_rough.png",
+                "sampler": "Sampler_10"
+            },
+            "fresnel": {
+                "value": 0.1,
+                "mode": "coeff"
+            },
+            "normal": {
+                "value": 1,
+                "texture": "DH_norm.png",
+                "sampler": "Sampler_10"
+            }
+        },
+        "DT": {
+            "macroblock": "Macroblock_0",
+            "blendblock": "Blendblock_0",
+            "shadow_const_bias": 0.01,
+            "workflow": "metallic",
+            "diffuse": {
+                "value": [
+                    1,
+                    1,
+                    1
+                ],
+                "background": [
+                    1,
+                    1,
+                    1,
+                    1
+                ],
+                "texture": "DT_diff.jpg",
+                "sampler": "Sampler_10"
+            },
+            "metalness": {
+                "value": 1.0,
+                "texture": "DT_metal.png",
+                "sampler": "Sampler_10"
+            },
+            "roughness": {
+                "value": 1.0,
+                "texture": "DT_rough.png",
+                "sampler": "Sampler_10"
+            },
+            "fresnel": {
+                "value": 0.1,
+                "mode": "coeff"
+            },
+            "normal": {
+                "value": 1,
+                "texture": "DT_norm.png",
+                "sampler": "Sampler_10"
+            }
         }
     }
 }

@@ -1,0 +1,4 @@
+
+Model: generated with Meshy 6 Lite (image to 3D, then texture) for the Paris-Dakar demo.
+Cleaned and exported with parisdakar sr3/vehicles (clean_vehicle.py, export_sr3.py).
+Physics: make_car.py from LK4.car.

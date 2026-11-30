@@ -25,6 +25,8 @@
 <c id="FR4" o="4" m="Elephant"    v="2.1" r="1" w="3" d="2" s="1.8"  y="1986" t="Terrain"    b="0" j="2" l="2" p="1" u="0"  e="0.86" n="0.90"  a="computergeekman" />
 <c id="HR"  o="4" m="Alligator"   v="2.1" r="1" w="3" d="2" s="2.1"  y="1996" t="Terrain"    b="0" j="1" l="2" p="1" u="0"  e="0.88" n="0.93"  a="thiagohenrinrique" />
 <c id="LK4" o="4" m="Bison"       v="2.0" r="1" w="3" d="2" s="2.3"  y="2008" t="Terrain"    b="0" j="1" l="1" p="1" u="0"  e="0.89" n="0.94"  a="clarabox" />
+<c id="DT"  o="4" m="Hino"       v="3.1" r="4" w="4" d="3" s="4.0"  y="2026" t="Terrain"    b="0" j="0" l="0" p="0" u="0"  e="1.00" n="1.00"  a="Meshy (Paris-Dakar demo)" />
+<c id="DH"  o="4" m="Hilux"       v="3.1" r="4" w="4" d="3" s="4.0"  y="2026" t="Terrain"    b="0" j="0" l="0" p="0" u="0"  e="1.00" n="1.00"  a="Meshy (Paris-Dakar demo)" />
  
 <c id="U8"  o="8" m="Caterpillar" v="2.7" r="2" w="4" d="4" s="2.5"  y="2086" t="Slow"       b="0" j="1" l="4" p="3" u="0"  e="0.90" n="0.94"  a="stundif" />
 <c id="UV"  o="4" m="Bear"        v="2.1" r="2" w="5" d="5" s="2.8"  y="2008" t="Extreme"    b="0" j="0" l="1" p="1" u="0"  e="0.90" n="1.00"  a="greyoxide" />
